@@ -2,7 +2,7 @@ The engine that Vs. Joe Stick is using.
 ## What is this engine?
 This is a reverse engineered version of the Newgrounds FNF build by AngelDTF, they are pretty awesome ngl.
 ## What are the modifications?
-Here's a list _(Since v1.0.1)_:
+Here's a list _**(Since v1.0.1)**_:
 * New resync (makes it playable, just not pleasant to hear.)
 * Ok fine it does have the non-mod folder memory optimization of Psych Engine.
 * Bar colours! (Is it really that hard to do tho?)
