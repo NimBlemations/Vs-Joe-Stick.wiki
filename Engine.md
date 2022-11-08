@@ -11,3 +11,5 @@ Here's a list:
 * _PRELOADING!_ (Not hard to do, just proud of it since nobody else really does it.)
 * A simple-complex scoring system. (In Preferences.)
 * Botplay! (Awesome.)
+## Can I port this to Psych Engine?
+Why? You're making me cry! ;_;
